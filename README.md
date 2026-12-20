@@ -1,3 +1,7 @@
+> [!WARNING]
+> **The Python version is deprecated and no longer maintained.**
+> Use the web version instead: **[aar.fayaz.one](https://aar.fayaz.one)** — it runs in your browser, no download needed.
+
 # Any Aspect Ratio for Tears of the Kingdom!
 A utility that dynamically creates a mod with a custom aspect ratio with HUD fix, custom controller merge, blackscreenfix, dfps, and more!
 
